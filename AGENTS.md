@@ -1,5 +1,9 @@
 # Curiosity
 
+## Git workflow
+
+See the [draft Git policy](docs/git-policy.md) for branches, commits, pull requests, and releases.
+
 ## Agent skills
 
 ### Issue tracker
