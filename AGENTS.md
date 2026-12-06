@@ -2,7 +2,7 @@
 
 ## Git workflow
 
-See the [draft Git policy](docs/git-policy.md) for branches, commits, pull requests, and releases.
+Follow the [Git policy](docs/git-policy.md) for branches, commits, pull requests, and releases.
 
 ## Agent skills
 

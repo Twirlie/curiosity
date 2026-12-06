@@ -1,7 +1,5 @@
 # Git policy
 
-Status: Draft for review.
-
 ## Branches
 
 - Use `main` as the default branch. Start each change from the latest `origin/main` and merge through a pull request.
@@ -27,6 +25,6 @@ Status: Draft for review.
 - Record notable changes for users or contributors under `[Unreleased]` in [CHANGELOG.md](../CHANGELOG.md). Leave routine cleanup out of the changelog.
 - When publishing a release, move its entries into a dated version section and tag the released `main` commit as `vX.Y.Z`.
 
-## Proposed GitHub enforcement
+## GitHub enforcement settings
 
 Require pull requests for `main` and block force pushes and deletion. Require stable CI checks once they exist. Enable squash merging and automatic deletion of merged branches. Keep mandatory approval counts off while the repo has a single active maintainer.
